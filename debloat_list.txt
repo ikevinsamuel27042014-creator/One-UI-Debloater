@@ -1,0 +1,27 @@
+# === Bixby ===
+/system/priv-app/Bixby
+/system/priv-app/BixbyAgentStub
+/system/priv-app/BixbyService
+/system/app/BixbyWakeup
+/system/priv-app/SystemUIBixby2
+
+# === AR / Emoji / Sticker Bloat ===
+/system/priv-app/AREmoji
+/system/priv-app/AREmojiEditor
+/system/app/ARZone
+/system/app/AvatarEmojiSticker
+/system/priv-app/StickerCenter
+
+# === Samsung Extras ===
+/system/priv-app/SamsungFree
+/system/app/SamsungKids
+/system/priv-app/GamingHub
+
+# === Meta / Facebook Stubs ===
+/system/app/FBAppManager_NS
+/system/priv-app/FBInstaller_NS
+/system/priv-app/FBServices
+
+# === Microsoft Stubs ===
+/system/app/OneDrive_Samsung_v3
+/system/priv-app/LinkToWindowsService
